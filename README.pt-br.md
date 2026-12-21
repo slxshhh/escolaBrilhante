@@ -1,3 +1,7 @@
+<p align="right">
+    <a href="./README.md">🇺🇸 English</a> | <strong>🇧🇷 Português</strong>
+  </p>
+
 # 🏫 Escola Brilhante - Jogo Educativo Interativo (ODS 4)
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
